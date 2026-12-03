@@ -1,0 +1,5 @@
+[console_scripts]
+battery_client = robot_voice.battery_client:main
+battery_server = robot_voice.battery_server:main
+voice_node = robot_voice.voice_node:main
+voice_publisher = robot_voice.voice_publisher:main

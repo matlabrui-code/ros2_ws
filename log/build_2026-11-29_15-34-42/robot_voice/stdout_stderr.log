@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing robot_voice.egg-info/PKG-INFO
+writing dependency_links to robot_voice.egg-info/dependency_links.txt
+writing entry points to robot_voice.egg-info/entry_points.txt
+writing requirements to robot_voice.egg-info/requires.txt
+writing top-level names to robot_voice.egg-info/top_level.txt
+reading manifest file 'robot_voice.egg-info/SOURCES.txt'
+writing manifest file 'robot_voice.egg-info/SOURCES.txt'
+running build_ext
+Creating /root/HomeRobotAI/ros2_ws/install/robot_voice/lib/python3.14/site-packages/robot-voice.egg-link (link to .)
+Installing voice_node script to /root/HomeRobotAI/ros2_ws/install/robot_voice/lib/robot_voice
+Installing voice_publisher script to /root/HomeRobotAI/ros2_ws/install/robot_voice/lib/robot_voice
+
+Installed /root/HomeRobotAI/ros2_ws/build/robot_voice
+running symlink_data

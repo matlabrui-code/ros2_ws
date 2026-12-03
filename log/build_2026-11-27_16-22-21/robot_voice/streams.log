@@ -1,0 +1,30 @@
+[0.486s] Invoking command in '/root/HomeRobotAI/ros2_ws/src/robot_voice': PYTHONPATH=/root/HomeRobotAI/ros2_ws/build/robot_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/HomeRobotAI/ros2_ws/install/robot_voice/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_voice build --build-base /root/HomeRobotAI/ros2_ws/build/robot_voice/build install --record /root/HomeRobotAI/ros2_ws/build/robot_voice/install.log --install-scripts $base/lib/robot_voice --single-version-externally-managed install_data
+[0.642s] running egg_info
+[0.650s] creating ../../build/robot_voice/robot_voice.egg-info
+[0.650s] writing ../../build/robot_voice/robot_voice.egg-info/PKG-INFO
+[0.650s] writing dependency_links to ../../build/robot_voice/robot_voice.egg-info/dependency_links.txt
+[0.650s] writing requirements to ../../build/robot_voice/robot_voice.egg-info/requires.txt
+[0.650s] writing top-level names to ../../build/robot_voice/robot_voice.egg-info/top_level.txt
+[0.651s] writing manifest file '../../build/robot_voice/robot_voice.egg-info/SOURCES.txt'
+[0.669s] reading manifest file '../../build/robot_voice/robot_voice.egg-info/SOURCES.txt'
+[0.670s] writing manifest file '../../build/robot_voice/robot_voice.egg-info/SOURCES.txt'
+[0.670s] running build
+[0.670s] running build_py
+[0.670s] creating /root/HomeRobotAI/ros2_ws/build/robot_voice/build/lib/robot_voice
+[0.670s] copying robot_voice/__init__.py -> /root/HomeRobotAI/ros2_ws/build/robot_voice/build/lib/robot_voice
+[0.671s] copying robot_voice/py.typed -> /root/HomeRobotAI/ros2_ws/build/robot_voice/build/lib/robot_voice
+[0.671s] running install
+[0.673s] running install_lib
+[0.682s] creating /root/HomeRobotAI/ros2_ws/install/robot_voice/lib/python3.14/site-packages/robot_voice
+[0.682s] copying /root/HomeRobotAI/ros2_ws/build/robot_voice/build/lib/robot_voice/__init__.py -> /root/HomeRobotAI/ros2_ws/install/robot_voice/lib/python3.14/site-packages/robot_voice
+[0.682s] copying /root/HomeRobotAI/ros2_ws/build/robot_voice/build/lib/robot_voice/py.typed -> /root/HomeRobotAI/ros2_ws/install/robot_voice/lib/python3.14/site-packages/robot_voice
+[0.682s] byte-compiling /root/HomeRobotAI/ros2_ws/install/robot_voice/lib/python3.14/site-packages/robot_voice/__init__.py to __init__.cpython-314.pyc
+[0.682s] running install_data
+[0.683s] creating /root/HomeRobotAI/ros2_ws/install/robot_voice/share/ament_index/resource_index/packages
+[0.683s] copying resource/robot_voice -> /root/HomeRobotAI/ros2_ws/install/robot_voice/share/ament_index/resource_index/packages
+[0.683s] copying package.xml -> /root/HomeRobotAI/ros2_ws/install/robot_voice/share/robot_voice
+[0.683s] running install_egg_info
+[0.691s] Copying ../../build/robot_voice/robot_voice.egg-info to /root/HomeRobotAI/ros2_ws/install/robot_voice/lib/python3.14/site-packages/robot_voice-0.0.0-py3.14.egg-info
+[0.692s] running install_scripts
+[0.738s] writing list of installed files to '/root/HomeRobotAI/ros2_ws/build/robot_voice/install.log'
+[0.757s] Invoked command in '/root/HomeRobotAI/ros2_ws/src/robot_voice' returned '0': PYTHONPATH=/root/HomeRobotAI/ros2_ws/build/robot_voice/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/HomeRobotAI/ros2_ws/install/robot_voice/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_voice build --build-base /root/HomeRobotAI/ros2_ws/build/robot_voice/build install --record /root/HomeRobotAI/ros2_ws/build/robot_voice/install.log --install-scripts $base/lib/robot_voice --single-version-externally-managed install_data
